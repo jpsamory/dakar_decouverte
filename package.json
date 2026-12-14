@@ -1,0 +1,12 @@
+{
+  "name": "dakar_decouverte",
+  "version": "1.0.0",
+  "description": "Application web de découverte des lieux touristiques de Dakar avec Tailwind CSS",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./input.css -o ./output.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
