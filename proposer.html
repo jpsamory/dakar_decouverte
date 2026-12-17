@@ -71,6 +71,88 @@
 
         </section>
 
+        <section class="max-w-3xl mx-auto px-6 pb-20">
+
+            <div class="bg-white p-8 md:p-10 shadow-sm border border-gray-100">
+
+                <h2 class="text-2xl font-semibold text-[#183D32] mb-3">
+                    Informations sur le lieu
+                </h2>
+
+                <p class="text-gray-500 mb-8">
+                    Remplissez les informations ci-dessous pour nous présenter votre découverte.
+                </p>
+
+                <form class="space-y-6">
+
+                    <div>
+                        <label for="nom" class="block text-sm font-medium mb-2">
+                            Nom du lieu *
+                        </label>
+
+                        <input type="text" id="nom" name="nom"
+                            placeholder="Exemple : Île de Gorée"
+                            required
+                            class="w-full border border-gray-300 px-4 py-3 outline-none focus:border-[#183D32]">
+                    </div>
+
+                    <div>
+                        <label for="localisation" class="block text-sm font-medium mb-2">
+                            Localisation *
+                        </label>
+
+                        <input type="text" id="localisation" name="localisation"
+                            placeholder="Exemple : Dakar, Sénégal"
+                            required
+                            class="w-full border border-gray-300 px-4 py-3 outline-none focus:border-[#183D32]">
+                    </div>
+
+                    <div>
+                        <label for="categorie" class="block text-sm font-medium mb-2">
+                            Catégorie *
+                        </label>
+
+                        <select id="categorie" name="categorie" required
+                                class="w-full border border-gray-300 px-4 py-3 bg-white outline-none focus:border-[#183D32]">
+
+                            <option value="">Choisir une catégorie</option>
+                            <option value="monument">Monument historique</option>
+                            <option value="plage">Plage</option>
+                            <option value="nature">Site naturel</option>
+                            <option value="culture">Lieu culturel</option>
+                            <option value="marche">Marché</option>
+                            <option value="autre">Autre</option>
+
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="description" class="block text-sm font-medium mb-2">
+                            Description du lieu *
+                        </label>
+
+                        <textarea id="description" name="description" rows="5"
+                                placeholder="Présentez ce lieu et expliquez pourquoi il mérite d'être découvert..."
+                                required
+                                class="w-full border border-gray-300 px-4 py-3 outline-none resize-y focus:border-[#183D32]"></textarea>
+                    </div>
+
+                    <div>
+                        <label for="photo" class="block text-sm font-medium mb-2">
+                            Photo du lieu (facultatif)
+                        </label>
+
+                        <input type="file" id="photo" name="photo" accept="image/*"
+                            class="w-full border border-gray-300 px-4 py-3 text-sm">
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
     </main>
 
 
